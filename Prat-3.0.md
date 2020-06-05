@@ -1,9 +1,9 @@
 Prat is a chat enhancement addon for World of Warcraft. While Prat is the addon that users install, all of the features are delivered by individually controllable modules.
 
 # Core Features
-In-Game Options Panel
-Profile System
-Module Control Options
+* In-Game Options Panel
+* Profile System
+* Module Control Options
 
 # Modules
 
