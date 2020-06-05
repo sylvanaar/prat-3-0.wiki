@@ -6,6 +6,7 @@ The settings that are saved by this module are:
 
 **Frame Appearance and Behavior**
 
+* Frame Name
 * Position and Size 
 * Background color and opacity
 * Font Size
@@ -16,6 +17,8 @@ The settings that are saved by this module are:
 * Message Types Enabled
 * Chat Channels Joined
 * Chat Colors
+* Chat Tab Flash Behavior
+
 
 
 
