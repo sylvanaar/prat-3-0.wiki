@@ -31,7 +31,7 @@ Prat is a chat enhancement addon for World of Warcraft. While Prat is the addon 
 * **HoverTips** - Shows tooltip when hovering over link in chat
 * **Invites** - Options for easy inviting of players to groups
 * **KeyBindings** - Adds chat related keybindings
-* **Memory** - Support saveing the Blizzard chat settings to your profile so they can be synced accross all your charactaers
+* **[Memory](https://github.com/sylvanaar/prat-3-0/wiki/Module:-Memory)** - Support saveing the Blizzard chat settings to your profile so they can be synced accross all your charactaers
 * **Mentions** - Support mentioning other players in chat
 * **Paragraph** - Chat window paragraph options.
 * **PlayerNames** - Player name formating options.
