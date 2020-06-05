@@ -7,8 +7,8 @@ Prat is a chat enhancement addon for World of Warcraft. While Prat is the addon 
 
 # Modules
 
-Achievements
-Alias
+* Achievements
+* Alias
 * AltNames
 * Bubbles
 * Buttons
