@@ -8,6 +8,7 @@ The settings that are saved by this module are:
 
 * Frame Name
 * Position and Size 
+* Minimized state and location
 * Background color and opacity
 * Font Size
 * Statuses: Shown, Docked, Locked and Uninteractable
